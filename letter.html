@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Letter</title>
+</head>
+<body class="center">
+
+<div class="envelope" onclick="openLetter()">✉️</div>
+
+<div id="letterContent" class="hidden">
+    <p>My love, you are the best thing in my life...</p>
+    <button onclick="closeLetter()">Close</button>
+    <button onclick="goFinal()">Next</button>
+</div>
+
+<script>
+function openLetter(){
+    document.getElementById("letterContent").classList.remove("hidden");
+}
+function closeLetter(){
+    document.getElementById("letterContent").classList.add("hidden");
+}
+function goFinal(){
+    window.location.href = "final.html";
+}
+</script>
+</body>
+</html>
